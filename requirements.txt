@@ -1,0 +1,7 @@
+langchain
+ollama
+pydantic
+beautifulsoup4
+requests
+fastapi
+uvicorn
